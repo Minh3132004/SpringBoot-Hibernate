@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>Bang cuu chuong <span th:text="${x}">x</span></h1>
+<table>
+    <tr th:each="x1 : ${#numbers.sequence(1,10)}">
+        <th th:text="${x}">x</th>
+        <th>x</th>
+        <th th:text="${x1}">x</th>
+        <th>=</th>
+        <th th:text="${x}*${x1}">x</th>
+    </tr>
+</table>
+</body>
+</html>
